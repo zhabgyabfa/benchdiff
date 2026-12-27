@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install benchdiff
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run CLI smoke checks
+        run: |
+          benchdiff inspect examples/baseline_native.json
+          benchdiff compare examples/baseline_native.json examples/candidate_native.json --format markdown
+          benchdiff convert examples/hyperfine_sample.json -o /tmp/hyperfine_native.json
+          benchdiff convert examples/pytest_bench_sample.json -o /tmp/pytest_native.json
+          benchdiff inspect /tmp/hyperfine_native.json
+          benchdiff inspect /tmp/pytest_native.json
