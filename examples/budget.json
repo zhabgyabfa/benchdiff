@@ -1,0 +1,18 @@
+{
+  "default_max_regression_pct": 5.0,
+  "rules": [
+    {
+      "metric": "sql_plan_compile_ms",
+      "max_p95": 14.0,
+      "max_regression_pct": 5.0
+    },
+    {
+      "metric": "api_parse_json_ms",
+      "max_mean": 6.0
+    },
+    {
+      "metric": "worker_throughput_rps",
+      "min_mean": 1100.0
+    }
+  ]
+}
