@@ -1,0 +1,32 @@
+{
+  "name": "main-baseline",
+  "commit": "a1b2c3d",
+  "branch": "main",
+  "timestamp": "2026-12-26T10:00:00Z",
+  "metrics": [
+    {
+      "name": "api_parse_json_ms",
+      "unit": "ms",
+      "direction": "lower_is_better",
+      "samples": [4.68, 4.75, 4.80, 4.72, 4.91, 4.84, 4.79, 4.88, 5.02, 4.76, 4.85, 4.84]
+    },
+    {
+      "name": "sql_plan_compile_ms",
+      "unit": "ms",
+      "direction": "lower_is_better",
+      "samples": [11.82, 12.05, 12.18, 11.96, 12.40, 12.11, 12.31, 12.02, 12.55, 11.90, 12.22, 12.16]
+    },
+    {
+      "name": "cache_lookup_us",
+      "unit": "us",
+      "direction": "lower_is_better",
+      "samples": [17.9, 18.2, 18.5, 18.1, 18.9, 18.4, 18.6, 18.0, 19.2, 18.3, 18.7, 18.2]
+    },
+    {
+      "name": "worker_throughput_rps",
+      "unit": "rps",
+      "direction": "higher_is_better",
+      "samples": [1228.0, 1241.0, 1252.0, 1236.0, 1260.0, 1244.0, 1249.0, 1239.0, 1266.0, 1232.0, 1254.0, 1245.0]
+    }
+  ]
+}

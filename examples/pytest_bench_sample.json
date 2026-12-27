@@ -1,0 +1,25 @@
+{
+  "datetime": "2026-12-27T09:15:00+00:00",
+  "commit_info": {
+    "id": "11223344",
+    "branch": "main"
+  },
+  "benchmarks": [
+    {
+      "name": "test_serialize_payload",
+      "fullname": "tests/test_bench.py::test_serialize_payload",
+      "stats": {
+        "mean": 0.00142,
+        "data": [0.00138, 0.00140, 0.00142, 0.00145, 0.00141, 0.00144, 0.00143, 0.00141]
+      }
+    },
+    {
+      "name": "test_validate_schema",
+      "fullname": "tests/test_bench.py::test_validate_schema",
+      "stats": {
+        "mean": 0.00310,
+        "data": [0.00301, 0.00308, 0.00312, 0.00315, 0.00309, 0.00311, 0.00314, 0.00310]
+      }
+    }
+  ]
+}

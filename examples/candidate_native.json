@@ -1,0 +1,38 @@
+{
+  "name": "pr-candidate",
+  "commit": "e4f5g6h",
+  "branch": "feat/query-cache",
+  "timestamp": "2026-12-27T11:30:00Z",
+  "metrics": [
+    {
+      "name": "api_parse_json_ms",
+      "unit": "ms",
+      "direction": "lower_is_better",
+      "samples": [3.62, 3.70, 3.78, 3.66, 3.84, 3.75, 3.71, 3.81, 3.92, 3.68, 3.73, 3.68]
+    },
+    {
+      "name": "sql_plan_compile_ms",
+      "unit": "ms",
+      "direction": "lower_is_better",
+      "samples": [15.40, 15.72, 15.95, 15.61, 16.32, 15.88, 16.04, 15.55, 16.58, 15.49, 15.99, 15.79]
+    },
+    {
+      "name": "cache_lookup_us",
+      "unit": "us",
+      "direction": "lower_is_better",
+      "samples": [18.1, 18.5, 18.8, 18.3, 19.2, 18.6, 18.9, 18.4, 19.5, 18.6, 18.9, 18.5]
+    },
+    {
+      "name": "worker_throughput_rps",
+      "unit": "rps",
+      "direction": "higher_is_better",
+      "samples": [1234.0, 1249.0, 1258.0, 1242.0, 1269.0, 1250.0, 1256.0, 1245.0, 1274.0, 1239.0, 1261.0, 1247.0]
+    },
+    {
+      "name": "stream_decode_ms",
+      "unit": "ms",
+      "direction": "lower_is_better",
+      "samples": [6.05, 6.18, 6.26, 6.12, 6.41, 6.29, 6.22, 6.15, 6.53, 6.19, 6.31, 6.17]
+    }
+  ]
+}

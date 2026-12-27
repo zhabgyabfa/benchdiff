@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "command": "python -m app parse --small",
+      "mean": 0.042,
+      "stddev": 0.002,
+      "median": 0.042,
+      "user": 0.036,
+      "system": 0.006,
+      "min": 0.039,
+      "max": 0.045,
+      "times": [0.040, 0.041, 0.042, 0.043, 0.042, 0.044, 0.039, 0.045],
+      "exit_codes": [0, 0, 0, 0, 0, 0, 0, 0]
+    },
+    {
+      "command": "python -m app parse --large",
+      "mean": 0.215,
+      "stddev": 0.008,
+      "median": 0.214,
+      "user": 0.198,
+      "system": 0.017,
+      "min": 0.205,
+      "max": 0.228,
+      "times": [0.205, 0.211, 0.214, 0.218, 0.222, 0.213, 0.228, 0.209],
+      "exit_codes": [0, 0, 0, 0, 0, 0, 0, 0]
+    }
+  ]
+}
